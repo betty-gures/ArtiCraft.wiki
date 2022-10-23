@@ -26,15 +26,9 @@ With a mechanic involving both hands (palms facing each other, and adjusting the
 ### Development Phases
 
 ![image](https://user-images.githubusercontent.com/60520606/159128296-733f12f0-7c50-4bbb-aa16-22c3c055d897.png)
-1. Firstly the [**requirements**](https://github.com/betty-gures/SWE573-Spring22/wiki/Requirements) will be determined, which can be regarded as the most essential phases of the project.
+1. Part 1: Scoping:
 
-2. After gathering the **final requirements**, the next step will be to draw the [**diagrams**](https://github.com/betty-gures/SWE573-Spring22/wiki/Diagrams)(use-case diagram, class diagram and sequence diagrams)
 
-3. The third step is to create [**mockups**](https://github.com/betty-gures/SWE573-Spring22/wiki/Mockups) and [**scenarios**](https://github.com/betty-gures/SWE573-Spring22/wiki/Conceptual-Mockups), in order to have a vivid vision of the future product.
+2. Part 2: Prototype
 
-4. Forth step is the **implementation** phase.
-
-5. Fifth step is to **dockerize** and **deploy** the final project.
-
-6. Final step is to submit the **final deliverables**
 
