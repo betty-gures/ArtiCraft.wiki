@@ -17,7 +17,7 @@ This wiki is made for XR Bootcamp's Prototyping course assignment. Here, Betül 
 
 ![image](https://user-images.githubusercontent.com/60520606/159118749-b28efba2-a36c-40f0-8944-c3fda1c93c39.png)
 
-This project is about developing a **platform** where people can _learn_, _teach_ and _socialize_, completely for **free**. On this platform, members can create pages about topics they are learning about and post all kinds of resourses and learning materials. The learning subjects can be of any kind, such as cooking, coding or even fixing a door, and other members can join these pages to learn new things.
+With a mechanic involving both hands (palms facing each other, and adjusting the distance between the hands), the user shall be able to create primitive geometric gameobjects (ex: spheres, cubes, cylinders of different sizes, size is defined by the player through the creation mechanic).
 ***
 
 
