@@ -19,6 +19,16 @@
 
 
 ***
+
+
+<img src="https://user-images.githubusercontent.com/60520606/159137891-2531015e-c096-4fd2-a9c1-3c96ab33cab0.gif" width="70" height="70">
+
+
+**Requirements**
+
+* [Requirement elicitation](https://github.com/betty-gures/SWE573-Spring22/wiki/Requirements)
+
+***
 ![image](https://user-images.githubusercontent.com/60520606/159119083-37a2307a-7a97-418c-8096-71b43c7a67e5.png)
 
 **Documentation and Research**
@@ -44,15 +54,6 @@
 
 ***
 
-
-<img src="https://user-images.githubusercontent.com/60520606/159137891-2531015e-c096-4fd2-a9c1-3c96ab33cab0.gif" width="70" height="70">
-
-
-**Requirements**
-
-* [Requirement elicitation](https://github.com/betty-gures/SWE573-Spring22/wiki/Requirements)
-
-***
 
 
  ![image](https://user-images.githubusercontent.com/60520606/159118664-c06820d2-7d54-4c62-8f3a-250565033545.png)
