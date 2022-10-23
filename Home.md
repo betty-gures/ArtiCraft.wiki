@@ -26,9 +26,9 @@ With a mechanic involving both hands (palms facing each other, and adjusting the
 ### Development Phases
 
 ![image](https://user-images.githubusercontent.com/60520606/159128296-733f12f0-7c50-4bbb-aa16-22c3c055d897.png)
-1. Part 1: Scoping:
+**Part 1:** Scoping: Planning the prototype project, to be delivered in one week
 
 
-2. Part 2: Prototype
+**Part 2:** Prototype: Final deliverable submission
 
 
