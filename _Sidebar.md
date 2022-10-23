@@ -14,5 +14,5 @@
 
 **Requirements**
 
-* [Requirement elicitation](https://github.com/betty-gures/SWE573-Spring22/wiki/Requirements)
+* [Requirements: Core and Strech Goals](https://github.com/betty-gures/ArtiCraft/wiki/Requirements)
 
