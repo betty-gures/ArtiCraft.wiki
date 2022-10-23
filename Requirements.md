@@ -1,5 +1,9 @@
 ## Features
 
+
+<img src="https://user-images.githubusercontent.com/60520606/159137891-2531015e-c096-4fd2-a9c1-3c96ab33cab0.gif" width="70" height="70">
+
+
 **Core features:** 
 
 These are the features that your prototype really needs to function or to prove your point.
