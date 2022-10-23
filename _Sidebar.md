@@ -14,5 +14,5 @@
 
 **Requirements**
 
-* [Requirements: Core and Strech Goals](https://github.com/betty-gures/ArtiCraft/wiki/Requirements)
+* [**Requirements:** Core and Strech Goals](https://github.com/betty-gures/ArtiCraft/wiki/Requirements)
 
