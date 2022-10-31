@@ -4,7 +4,7 @@
 This wiki is made for XR Bootcamp's Prototyping course assignment. Here, Betül Güreş is documenting the **important notes**, and **project essentials** of the prototype made for week 1.
 
 ![image](https://user-images.githubusercontent.com/60520606/159118728-18c1c14d-97fe-4682-a17f-e947543c4a59.png)
-### [Project Gameplay Video Link- Coming soon](https://github.com/betty-gures/ArtiCraft/)
+### [Project Gameplay Video Link](https://www.youtube.com/watch?v=dhvavS9k8TM&ab_channel=bet%C3%BClg%C3%BCre%C5%9F)
 
 
 
